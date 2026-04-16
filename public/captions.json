@@ -1,0 +1,5 @@
+[
+  { "text": "Hello world", "startFrame": 0, "endFrame": 59 },
+  { "text": "This is Remotion", "startFrame": 60, "endFrame": 119 },
+  { "text": "TikTok ready", "startFrame": 120, "endFrame": 179 }
+]
