@@ -1,5 +1,5 @@
 import React from "react";
-import { Audio } from "remotion";
+import { Html5Audio } from "remotion";
 
 type Props = {
   src: string;
@@ -7,5 +7,5 @@ type Props = {
 };
 
 export const AudioTrack: React.FC<Props> = ({ src, volume = 1 }) => {
-  return <Audio src={src} volume={volume} />;
+  return <Html5Audio src={src} volume={volume} />;
 };
