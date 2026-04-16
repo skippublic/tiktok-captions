@@ -30,6 +30,7 @@ export const CaptionTrack: React.FC<Props> = ({ captions }) => {
 
   const framesSinceStart = frame - current.startFrame;
   const opacity = interpolate(framesSinceStart, [0, 8], [0, 1], {
+    extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
   const scale = spring({
